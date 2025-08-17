@@ -11,7 +11,7 @@ export default function Header() {
             <header className="header_container flex items-center justify-around bg-slate-50">
                 <Link href={route('home')}>
                     <img
-                        src="images/BF-Magazine-Logo-REV-2.png"
+                        src="images/LogoImage.jpg"
                         alt=""
                         className="h-20"
                     />

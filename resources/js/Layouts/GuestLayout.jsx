@@ -6,7 +6,7 @@ export default function GuestLayout({ children }) {
             <div>
                 <Link href={route('home')}>
                     <img
-                        src="images/BF-Magazine-Logo-REV-2.png"
+                        src="images/LogoImage.jpg"
                         alt=""
                         className="h-20"
                     />

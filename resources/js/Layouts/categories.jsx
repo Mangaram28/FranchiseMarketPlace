@@ -83,7 +83,7 @@ export default function Categories({ pagination, listings }) {
                 {categories.map((category, index) => (
                     <div
                         key={index}
-                        className="lists relative flex h-40 w-60 cursor-pointer flex-col rounded-lg bg-[url('images/BF-Magazine-Logo-REV-2.png')] bg-cover shadow-lg hover:shadow-2xl"
+                        className="lists relative flex h-40 w-60 cursor-pointer flex-col rounded-lg bg-[url('images/LogoImage.jpg')] bg-cover shadow-lg hover:shadow-2xl"
                         onClick={() => handleCategoryClick(category)}
                     >
                         <h3 className="z-10 text-center text-lg font-semibold text-black">
